@@ -1,3 +1,3 @@
 Welcome to the 14film wiki!
 
-14fc.com, 14 Film Corporation, a media company that investigates business journalism trends in the marketplace.
+14fc.com, 14 Film Corporation is an active establishment registered under the Canada Business Corporations Act with federal corporation number 7126999 (HST business no 818491821). The incorporation was conducted on 2009-02-19. The company is based in Mississauga at 1411-4850 Glen Erin Dr, Mississauga, in Ontario administrative division number (Ontario corporation no 003040499). Visit 14film.com and get bulletin board updates 24 hours a day, 7 days a week on business journalism trends in the marketplace.
